@@ -1,0 +1,7 @@
+100 shot
+300 shot
+900 shot
+2000 shot
+3000 shot
+4400 shot
+4600 end

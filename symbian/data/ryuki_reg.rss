@@ -1,0 +1,5 @@
+#include <appinfo.rh>
+#include <ryuki.rsg>
+UID2 KUidAppRegistrationResourceFile
+UID3 0xE0A7B017
+RESOURCE APP_REGISTRATION_INFO { app_file = "ryuki"; localisable_resource_file = "\\resource\\apps\\ryuki"; localisable_resource_id = R_RYUKI_INFO; }
